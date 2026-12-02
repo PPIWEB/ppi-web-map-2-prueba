@@ -2760,7 +2760,7 @@ var json_COMBINADO_3 = {
         "Manzana": "1",
         "Lote": "4",
         "Superficie": "",
-        "Estado": "LIBRE",
+        "Estado": "VENDIDO",
         "Cuota": "700.000",
         "Total": "91.000.000",
         "Descuento": "50%",
@@ -69459,11 +69459,11 @@ var json_COMBINADO_3 = {
         "Manzana": "1",
         "Lote": "6",
         "Superficie": "360.24",
-        "Estado": "RECUPERADO",
-        "Cuota": "850.000",
-        "Total": "110.500.000",
+        "Estado": "VENDIDO",
+        "Cuota": "765.000",
+        "Total": "99.450.000",
         "Descuento": "50%",
-        "Contado": "55.250.000Gs."
+        "Contado": "49.725.000Gs."
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -69502,11 +69502,11 @@ var json_COMBINADO_3 = {
         "Manzana": "1",
         "Lote": "7",
         "Superficie": "360.24",
-        "Estado": "RECUPERADO",
-        "Cuota": "800.000",
-        "Total": "104.000.000",
+        "Estado": "VENDIDO",
+        "Cuota": "720.000",
+        "Total": "93.600.000",
         "Descuento": "50%",
-        "Contado": "52.000.000Gs."
+        "Contado": "46.800.000Gs."
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -69588,11 +69588,11 @@ var json_COMBINADO_3 = {
         "Manzana": "1",
         "Lote": "9",
         "Superficie": "360.23",
-        "Estado": "RECUPERADO",
-        "Cuota": "950.000",
-        "Total": "123.500.000",
+        "Estado": "VENDIDO",
+        "Cuota": "855.000",
+        "Total": "111.150.000",
         "Descuento": "50%",
-        "Contado": "61.750.000Gs."
+        "Contado": "55.575.000Gs."
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -72431,11 +72431,11 @@ var json_COMBINADO_3 = {
         "Manzana": "6",
         "Lote": "8",
         "Superficie": "360.24",
-        "Estado": "LIBRE",
-        "Cuota": "650.000",
-        "Total": "84.500.000",
+        "Estado": "VENDIDO",
+        "Cuota": "585.000",
+        "Total": "76.050.000",
         "Descuento": "50%",
-        "Contado": "42.250.000Gs."
+        "Contado": "38.025.000Gs."
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -72478,11 +72478,11 @@ var json_COMBINADO_3 = {
         "Manzana": "6",
         "Lote": "9",
         "Superficie": "360.24",
-        "Estado": "LIBRE",
-        "Cuota": "650.000",
-        "Total": "84.500.000",
+        "Estado": "VENDIDO",
+        "Cuota": "585.000",
+        "Total": "76.050.000",
         "Descuento": "50%",
-        "Contado": "42.250.000Gs."
+        "Contado": "38.025.000Gs."
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -72525,11 +72525,11 @@ var json_COMBINADO_3 = {
         "Manzana": "6",
         "Lote": "10",
         "Superficie": "360.24",
-        "Estado": "LIBRE",
-        "Cuota": "650.000",
-        "Total": "84.500.000",
+        "Estado": "VENDIDO",
+        "Cuota": "585.000",
+        "Total": "76.050.000",
         "Descuento": "50%",
-        "Contado": "42.250.000Gs."
+        "Contado": "38.025.000Gs."
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -103326,7 +103326,7 @@ var json_COMBINADO_3 = {
         "Manzana": "8",
         "Lote": "6",
         "Superficie": "",
-        "Estado": "RECUPERADO",
+        "Estado": "VENDIDO",
         "Cuota": "615.000",
         "Total": "79.950.000",
         "Descuento": "30%",
@@ -108612,7 +108612,7 @@ var json_COMBINADO_3 = {
         "Manzana": "5",
         "Lote": "5",
         "Superficie": "",
-        "Estado": "RECUPERADO",
+        "Estado": "VENDIDO",
         "Cuota": "600.000",
         "Total": "78.000.000",
         "Descuento": "50%",
@@ -139466,7 +139466,7 @@ var json_COMBINADO_3 = {
         "Manzana": "1",
         "Lote": "11",
         "Superficie": "365.57",
-        "Estado": "P",
+        "Estado": "VENDIDO",
         "Cuota": "950.000",
         "Total": "123.500.000",
         "Descuento": "35%",
