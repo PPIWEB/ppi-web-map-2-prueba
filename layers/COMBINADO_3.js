@@ -78930,7 +78930,7 @@ var json_COMBINADO_3 = {
         "Manzana": "8",
         "Lote": "5",
         "Superficie": "490.53",
-        "Estado": "LIBRE",
+        "Estado": "VENDIDO",
         "Cuota": "750.000",
         "Total": "97.500.000",
         "Descuento": "50%",
@@ -92468,7 +92468,7 @@ var json_COMBINADO_3 = {
         "Manzana": "7",
         "Lote": "17",
         "Superficie": "360.00",
-        "Estado": "LIBRE",
+        "Estado": "VENDIDO",
         "Cuota": "350.000",
         "Total": "45.500.000",
         "Descuento": "40%",
@@ -155425,11 +155425,11 @@ var json_COMBINADO_3 = {
         "Manzana": "1",
         "Lote": "1",
         "Superficie": "427.54",
-        "Estado": "N",
-        "Cuota": "1.400.000",
-        "Total": "182.000.000",
+        "Estado": "VENDIDO",
+        "Cuota": "1.500.000",
+        "Total": "195.000.000",
         "Descuento": "50%",
-        "Contado": "91.000.000Gs."
+        "Contado": "97.500.000Gs."
       },
       "geometry": {
         "type": "MultiPolygon",
