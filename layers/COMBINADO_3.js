@@ -92682,7 +92682,7 @@ var json_COMBINADO_3 = {
         "ID": "42-1-5",
         "Manzana": "1",
         "Lote": "5",
-        "Superficie": "",
+        "Superficie": "402.84",
         "Estado": "VENDIDO",
         "Cuota": "350.000",
         "Total": "45.500.000",
